@@ -1,0 +1,245 @@
+[
+  {
+    "signal_id": "sig-acme-robotics-1",
+    "account_id": "acme-robotics",
+    "signal_type": "funding",
+    "headline": "Acme Robotics raises $75M Series C",
+    "detail": "Acme closed a $75M Series C led by Sequoia to scale its warehouse fleet software and double its data team.",
+    "detected_on": "2026-05-28",
+    "source": "TechCrunch"
+  },
+  {
+    "signal_id": "sig-acme-robotics-2",
+    "account_id": "acme-robotics",
+    "signal_type": "exec_hire",
+    "headline": "Acme hires former AWS exec as Chief Data Officer",
+    "detail": "Acme appointed a new CDO from AWS to build a centralized analytics platform.",
+    "detected_on": "2026-06-02",
+    "source": "LinkedIn"
+  },
+  {
+    "signal_id": "sig-northwind-logistics-1",
+    "account_id": "northwind-logistics",
+    "signal_type": "funding",
+    "headline": "Northwind Logistics secures Series B funding",
+    "detail": "Northwind raised a Series B to expand its carrier marketplace and invest in real-time observability.",
+    "detected_on": "2026-05-10",
+    "source": "PR Newswire"
+  },
+  {
+    "signal_id": "sig-northwind-logistics-2",
+    "account_id": "northwind-logistics",
+    "signal_type": "hiring_surge",
+    "headline": "Northwind opens 40 platform-engineering roles",
+    "detail": "A surge in platform and SRE hiring signals a major reliability initiative.",
+    "detected_on": "2026-06-05",
+    "source": "LinkedIn Jobs"
+  },
+  {
+    "signal_id": "sig-helios-energy-1",
+    "account_id": "helios-energy",
+    "signal_type": "hiring_surge",
+    "headline": "Helios Energy signals hiring surge",
+    "detail": "Helios Energy shows recent hiring surge activity relevant to a data-platform buyer.",
+    "detected_on": "2026-06-07",
+    "source": "Industry Wire"
+  },
+  {
+    "signal_id": "sig-vertex-health-1",
+    "account_id": "vertex-health",
+    "signal_type": "exec_hire",
+    "headline": "Vertex Health signals exec hire",
+    "detail": "Vertex Health shows recent exec hire activity relevant to a data-platform buyer.",
+    "detected_on": "2026-04-08",
+    "source": "Industry Wire"
+  },
+  {
+    "signal_id": "sig-quantum-pay-1",
+    "account_id": "quantum-pay",
+    "signal_type": "funding",
+    "headline": "QuantumPay signals funding",
+    "detail": "QuantumPay shows recent funding activity relevant to a data-platform buyer.",
+    "detected_on": "2026-05-09",
+    "source": "Industry Wire"
+  },
+  {
+    "signal_id": "sig-cobalt-cloud-1",
+    "account_id": "cobalt-cloud",
+    "signal_type": "product_launch",
+    "headline": "Cobalt Cloud launches AI incident triage",
+    "detail": "Cobalt shipped an AI-assisted incident-response feature, signaling investment in observability tooling.",
+    "detected_on": "2026-06-09",
+    "source": "Company Blog"
+  },
+  {
+    "signal_id": "sig-meridian-retail-1",
+    "account_id": "meridian-retail",
+    "signal_type": "expansion",
+    "headline": "Meridian Retail Group signals expansion",
+    "detail": "Meridian Retail Group shows recent expansion activity relevant to a data-platform buyer.",
+    "detected_on": "2026-04-11",
+    "source": "Industry Wire"
+  },
+  {
+    "signal_id": "sig-orbital-media-1",
+    "account_id": "orbital-media",
+    "signal_type": "hiring_surge",
+    "headline": "Orbital Media signals hiring surge",
+    "detail": "Orbital Media shows recent hiring surge activity relevant to a data-platform buyer.",
+    "detected_on": "2026-05-12",
+    "source": "Industry Wire"
+  },
+  {
+    "signal_id": "sig-pioneer-edu-1",
+    "account_id": "pioneer-edu",
+    "signal_type": "exec_hire",
+    "headline": "Pioneer Education signals exec hire",
+    "detail": "Pioneer Education shows recent exec hire activity relevant to a data-platform buyer.",
+    "detected_on": "2026-06-13",
+    "source": "Industry Wire"
+  },
+  {
+    "signal_id": "sig-summit-telecom-1",
+    "account_id": "summit-telecom",
+    "signal_type": "funding",
+    "headline": "Summit Telecom signals funding",
+    "detail": "Summit Telecom shows recent funding activity relevant to a data-platform buyer.",
+    "detected_on": "2026-04-14",
+    "source": "Industry Wire"
+  },
+  {
+    "signal_id": "sig-brightwave-software-1",
+    "account_id": "brightwave-software",
+    "signal_type": "tech_adoption",
+    "headline": "Brightwave Software signals tech adoption",
+    "detail": "Brightwave Software shows recent tech adoption activity relevant to a data-platform buyer.",
+    "detected_on": "2026-05-15",
+    "source": "Industry Wire"
+  },
+  {
+    "signal_id": "sig-ironclad-manufacturing-1",
+    "account_id": "ironclad-manufacturing",
+    "signal_type": "expansion",
+    "headline": "Ironclad Manufacturing signals expansion",
+    "detail": "Ironclad Manufacturing shows recent expansion activity relevant to a data-platform buyer.",
+    "detected_on": "2026-06-16",
+    "source": "Industry Wire"
+  },
+  {
+    "signal_id": "sig-cascade-fintech-1",
+    "account_id": "cascade-fintech",
+    "signal_type": "hiring_surge",
+    "headline": "Cascade Fintech signals hiring surge",
+    "detail": "Cascade Fintech shows recent hiring surge activity relevant to a data-platform buyer.",
+    "detected_on": "2026-04-17",
+    "source": "Industry Wire"
+  },
+  {
+    "signal_id": "sig-evergreen-health-1",
+    "account_id": "evergreen-health",
+    "signal_type": "exec_hire",
+    "headline": "Evergreen Health Systems signals exec hire",
+    "detail": "Evergreen Health Systems shows recent exec hire activity relevant to a data-platform buyer.",
+    "detected_on": "2026-05-18",
+    "source": "Industry Wire"
+  },
+  {
+    "signal_id": "sig-nimbus-retail-1",
+    "account_id": "nimbus-retail",
+    "signal_type": "funding",
+    "headline": "Nimbus Retail signals funding",
+    "detail": "Nimbus Retail shows recent funding activity relevant to a data-platform buyer.",
+    "detected_on": "2026-06-19",
+    "source": "Industry Wire"
+  },
+  {
+    "signal_id": "sig-apex-energy-1",
+    "account_id": "apex-energy",
+    "signal_type": "tech_adoption",
+    "headline": "Apex Energy Partners signals tech adoption",
+    "detail": "Apex Energy Partners shows recent tech adoption activity relevant to a data-platform buyer.",
+    "detected_on": "2026-04-20",
+    "source": "Industry Wire"
+  },
+  {
+    "signal_id": "sig-lumen-media-1",
+    "account_id": "lumen-media",
+    "signal_type": "expansion",
+    "headline": "Lumen Media signals expansion",
+    "detail": "Lumen Media shows recent expansion activity relevant to a data-platform buyer.",
+    "detected_on": "2026-05-21",
+    "source": "Industry Wire"
+  },
+  {
+    "signal_id": "sig-forge-logistics-1",
+    "account_id": "forge-logistics",
+    "signal_type": "hiring_surge",
+    "headline": "Forge Logistics signals hiring surge",
+    "detail": "Forge Logistics shows recent hiring surge activity relevant to a data-platform buyer.",
+    "detected_on": "2026-06-22",
+    "source": "Industry Wire"
+  },
+  {
+    "signal_id": "sig-delta-software-1",
+    "account_id": "delta-software",
+    "signal_type": "exec_hire",
+    "headline": "Delta Software signals exec hire",
+    "detail": "Delta Software shows recent exec hire activity relevant to a data-platform buyer.",
+    "detected_on": "2026-04-23",
+    "source": "Industry Wire"
+  },
+  {
+    "signal_id": "sig-polaris-fintech-1",
+    "account_id": "polaris-fintech",
+    "signal_type": "funding",
+    "headline": "Polaris Fintech signals funding",
+    "detail": "Polaris Fintech shows recent funding activity relevant to a data-platform buyer.",
+    "detected_on": "2026-05-24",
+    "source": "Industry Wire"
+  },
+  {
+    "signal_id": "sig-granite-manufacturing-1",
+    "account_id": "granite-manufacturing",
+    "signal_type": "tech_adoption",
+    "headline": "Granite Manufacturing signals tech adoption",
+    "detail": "Granite Manufacturing shows recent tech adoption activity relevant to a data-platform buyer.",
+    "detected_on": "2026-06-05",
+    "source": "Industry Wire"
+  },
+  {
+    "signal_id": "sig-sable-healthcare-1",
+    "account_id": "sable-healthcare",
+    "signal_type": "expansion",
+    "headline": "Sable Healthcare signals expansion",
+    "detail": "Sable Healthcare shows recent expansion activity relevant to a data-platform buyer.",
+    "detected_on": "2026-04-06",
+    "source": "Industry Wire"
+  },
+  {
+    "signal_id": "sig-zenith-telecom-1",
+    "account_id": "zenith-telecom",
+    "signal_type": "hiring_surge",
+    "headline": "Zenith Telecom signals hiring surge",
+    "detail": "Zenith Telecom shows recent hiring surge activity relevant to a data-platform buyer.",
+    "detected_on": "2026-05-07",
+    "source": "Industry Wire"
+  },
+  {
+    "signal_id": "sig-harborview-energy-1",
+    "account_id": "harborview-energy",
+    "signal_type": "exec_hire",
+    "headline": "Harborview Energy signals exec hire",
+    "detail": "Harborview Energy shows recent exec hire activity relevant to a data-platform buyer.",
+    "detected_on": "2026-06-08",
+    "source": "Industry Wire"
+  },
+  {
+    "signal_id": "sig-kestrel-education-1",
+    "account_id": "kestrel-education",
+    "signal_type": "funding",
+    "headline": "Kestrel Education signals funding",
+    "detail": "Kestrel Education shows recent funding activity relevant to a data-platform buyer.",
+    "detected_on": "2026-04-09",
+    "source": "Industry Wire"
+  }
+]

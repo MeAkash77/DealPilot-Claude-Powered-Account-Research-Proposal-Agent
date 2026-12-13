@@ -1,0 +1,415 @@
+[
+  {
+    "account_id": "acme-robotics",
+    "name": "Acme Robotics",
+    "industry": "Manufacturing",
+    "employee_count": 1200,
+    "annual_revenue_usd": 340000000,
+    "headquarters": "Austin, TX",
+    "website": "https://acmerobotics.example.com",
+    "description": "Industrial robotics maker building warehouse automation arms and fleet software.",
+    "founded_year": 2011,
+    "tech_stack": [
+      "AWS",
+      "Kubernetes",
+      "Snowflake",
+      "Python"
+    ]
+  },
+  {
+    "account_id": "northwind-logistics",
+    "name": "Northwind Logistics",
+    "industry": "Logistics",
+    "employee_count": 4200,
+    "annual_revenue_usd": 980000000,
+    "headquarters": "Chicago, IL",
+    "website": "https://northwindlogistics.example.com",
+    "description": "National freight and last-mile logistics network with a large carrier marketplace.",
+    "founded_year": 2004,
+    "tech_stack": [
+      "GCP",
+      "Kafka",
+      "Postgres",
+      "Go"
+    ]
+  },
+  {
+    "account_id": "helios-energy",
+    "name": "Helios Energy",
+    "industry": "Energy",
+    "employee_count": 800,
+    "annual_revenue_usd": 410000000,
+    "headquarters": "Denver, CO",
+    "website": "https://heliosenergy.example.com",
+    "description": "Utility-scale solar developer and operator of distributed energy resources.",
+    "founded_year": 2014,
+    "tech_stack": [
+      "Azure",
+      "Databricks",
+      "Spark"
+    ]
+  },
+  {
+    "account_id": "vertex-health",
+    "name": "Vertex Health",
+    "industry": "Healthcare",
+    "employee_count": 2600,
+    "annual_revenue_usd": 720000000,
+    "headquarters": "Boston, MA",
+    "website": "https://vertexhealth.example.com",
+    "description": "Provider of revenue-cycle and patient-engagement software for hospital systems.",
+    "founded_year": 1998,
+    "tech_stack": [
+      "AWS",
+      "Snowflake",
+      "FHIR",
+      "Java"
+    ]
+  },
+  {
+    "account_id": "quantum-pay",
+    "name": "QuantumPay",
+    "industry": "Fintech",
+    "employee_count": 950,
+    "annual_revenue_usd": 260000000,
+    "headquarters": "New York, NY",
+    "website": "https://quantumpay.example.com",
+    "description": "Embedded-payments platform powering checkout for mid-market marketplaces.",
+    "founded_year": 2016,
+    "tech_stack": [
+      "GCP",
+      "Kubernetes",
+      "Kafka",
+      "Rust"
+    ]
+  },
+  {
+    "account_id": "cobalt-cloud",
+    "name": "Cobalt Cloud",
+    "industry": "Software",
+    "employee_count": 540,
+    "annual_revenue_usd": 150000000,
+    "headquarters": "Seattle, WA",
+    "website": "https://cobaltcloud.example.com",
+    "description": "Observability and incident-response platform for cloud-native engineering teams.",
+    "founded_year": 2017,
+    "tech_stack": [
+      "AWS",
+      "Terraform",
+      "Go",
+      "ClickHouse"
+    ]
+  },
+  {
+    "account_id": "meridian-retail",
+    "name": "Meridian Retail Group",
+    "industry": "Retail",
+    "employee_count": 9800,
+    "annual_revenue_usd": 3100000000,
+    "headquarters": "Columbus, OH",
+    "website": "https://meridianretail.example.com",
+    "description": "Omnichannel apparel retailer with 600 stores and a growing e-commerce arm.",
+    "founded_year": 1986,
+    "tech_stack": [
+      "Azure",
+      "SAP",
+      "Snowflake"
+    ]
+  },
+  {
+    "account_id": "orbital-media",
+    "name": "Orbital Media",
+    "industry": "Media",
+    "employee_count": 320,
+    "annual_revenue_usd": 88000000,
+    "headquarters": "Los Angeles, CA",
+    "website": "https://orbitalmedia.example.com",
+    "description": "Streaming sports-media company with ad-supported and subscription tiers.",
+    "founded_year": 2013,
+    "tech_stack": [
+      "GCP",
+      "BigQuery",
+      "Node.js"
+    ]
+  },
+  {
+    "account_id": "pioneer-edu",
+    "name": "Pioneer Education",
+    "industry": "Education",
+    "employee_count": 410,
+    "annual_revenue_usd": 65000000,
+    "headquarters": "Atlanta, GA",
+    "website": "https://pioneeredu.example.com",
+    "description": "Online upskilling platform partnering with universities on credentialed programs.",
+    "founded_year": 2015,
+    "tech_stack": [
+      "AWS",
+      "Postgres",
+      "Python",
+      "React"
+    ]
+  },
+  {
+    "account_id": "summit-telecom",
+    "name": "Summit Telecom",
+    "industry": "Telecom",
+    "employee_count": 7300,
+    "annual_revenue_usd": 2400000000,
+    "headquarters": "Dallas, TX",
+    "website": "https://summittelecom.example.com",
+    "description": "Regional fiber and 5G provider serving the south-central US.",
+    "founded_year": 1995,
+    "tech_stack": [
+      "Azure",
+      "Oracle",
+      "Kafka"
+    ]
+  },
+  {
+    "account_id": "brightwave-software",
+    "name": "Brightwave Software",
+    "industry": "Software",
+    "employee_count": 280,
+    "annual_revenue_usd": 72000000,
+    "headquarters": "Portland, OR",
+    "website": "https://brightwavesoftware.example.com",
+    "description": "Workflow-automation SaaS for professional-services firms.",
+    "founded_year": 2018,
+    "tech_stack": [
+      "AWS",
+      "Kubernetes",
+      "Python",
+      "Postgres"
+    ]
+  },
+  {
+    "account_id": "ironclad-manufacturing",
+    "name": "Ironclad Manufacturing",
+    "industry": "Manufacturing",
+    "employee_count": 3100,
+    "annual_revenue_usd": 850000000,
+    "headquarters": "Detroit, MI",
+    "website": "https://ironcladmanufacturing.example.com",
+    "description": "Tier-1 automotive components supplier modernizing its plant-floor data stack.",
+    "founded_year": 1972,
+    "tech_stack": [
+      "On-prem",
+      "SAP",
+      "MSSQL"
+    ]
+  },
+  {
+    "account_id": "cascade-fintech",
+    "name": "Cascade Fintech",
+    "industry": "Fintech",
+    "employee_count": 620,
+    "annual_revenue_usd": 180000000,
+    "headquarters": "San Francisco, CA",
+    "website": "https://cascadefintech.example.com",
+    "description": "Treasury-management and cash-flow forecasting platform for SMBs.",
+    "founded_year": 2019,
+    "tech_stack": [
+      "GCP",
+      "Kubernetes",
+      "Python",
+      "Snowflake"
+    ]
+  },
+  {
+    "account_id": "evergreen-health",
+    "name": "Evergreen Health Systems",
+    "industry": "Healthcare",
+    "employee_count": 5400,
+    "annual_revenue_usd": 1600000000,
+    "headquarters": "Minneapolis, MN",
+    "website": "https://evergreenhealth.example.com",
+    "description": "Integrated health system running 12 hospitals and 80 clinics.",
+    "founded_year": 1989,
+    "tech_stack": [
+      "Azure",
+      "Epic",
+      "Snowflake"
+    ]
+  },
+  {
+    "account_id": "nimbus-retail",
+    "name": "Nimbus Retail",
+    "industry": "Retail",
+    "employee_count": 1500,
+    "annual_revenue_usd": 520000000,
+    "headquarters": "Nashville, TN",
+    "website": "https://nimbusretail.example.com",
+    "description": "Digitally-native home-goods brand expanding into physical retail.",
+    "founded_year": 2009,
+    "tech_stack": [
+      "AWS",
+      "Shopify",
+      "BigQuery"
+    ]
+  },
+  {
+    "account_id": "apex-energy",
+    "name": "Apex Energy Partners",
+    "industry": "Energy",
+    "employee_count": 2100,
+    "annual_revenue_usd": 1100000000,
+    "headquarters": "Houston, TX",
+    "website": "https://apexenergy.example.com",
+    "description": "Midstream natural-gas operator investing in carbon-capture pilots.",
+    "founded_year": 2001,
+    "tech_stack": [
+      "Azure",
+      "OSIsoft PI",
+      "Spark"
+    ]
+  },
+  {
+    "account_id": "lumen-media",
+    "name": "Lumen Media",
+    "industry": "Media",
+    "employee_count": 760,
+    "annual_revenue_usd": 210000000,
+    "headquarters": "New York, NY",
+    "website": "https://lumenmedia.example.com",
+    "description": "Digital publisher and newsletter network monetizing first-party data.",
+    "founded_year": 2008,
+    "tech_stack": [
+      "AWS",
+      "Snowflake",
+      "Node.js"
+    ]
+  },
+  {
+    "account_id": "forge-logistics",
+    "name": "Forge Logistics",
+    "industry": "Logistics",
+    "employee_count": 1900,
+    "annual_revenue_usd": 430000000,
+    "headquarters": "Memphis, TN",
+    "website": "https://forgelogistics.example.com",
+    "description": "Cold-chain logistics specialist for pharma and grocery clients.",
+    "founded_year": 2012,
+    "tech_stack": [
+      "GCP",
+      "Kafka",
+      "Go",
+      "Postgres"
+    ]
+  },
+  {
+    "account_id": "delta-software",
+    "name": "Delta Software",
+    "industry": "Software",
+    "employee_count": 1100,
+    "annual_revenue_usd": 300000000,
+    "headquarters": "Austin, TX",
+    "website": "https://deltasoftware.example.com",
+    "description": "Identity and access-management platform for regulated enterprises.",
+    "founded_year": 2010,
+    "tech_stack": [
+      "AWS",
+      "Kubernetes",
+      "Java",
+      "Kafka"
+    ]
+  },
+  {
+    "account_id": "polaris-fintech",
+    "name": "Polaris Fintech",
+    "industry": "Fintech",
+    "employee_count": 340,
+    "annual_revenue_usd": 95000000,
+    "headquarters": "Miami, FL",
+    "website": "https://polarisfintech.example.com",
+    "description": "Cross-border payroll and contractor-payments startup scaling in LATAM.",
+    "founded_year": 2020,
+    "tech_stack": [
+      "GCP",
+      "Python",
+      "Postgres",
+      "React"
+    ]
+  },
+  {
+    "account_id": "granite-manufacturing",
+    "name": "Granite Manufacturing",
+    "industry": "Manufacturing",
+    "employee_count": 680,
+    "annual_revenue_usd": 190000000,
+    "headquarters": "Pittsburgh, PA",
+    "website": "https://granitemanufacturing.example.com",
+    "description": "Precision-machining shop adding predictive-maintenance analytics.",
+    "founded_year": 2006,
+    "tech_stack": [
+      "On-prem",
+      "Snowflake",
+      "Python"
+    ]
+  },
+  {
+    "account_id": "sable-healthcare",
+    "name": "Sable Healthcare",
+    "industry": "Healthcare",
+    "employee_count": 1300,
+    "annual_revenue_usd": 360000000,
+    "headquarters": "Philadelphia, PA",
+    "website": "https://sablehealthcare.example.com",
+    "description": "Value-based care enablement platform for physician groups.",
+    "founded_year": 2013,
+    "tech_stack": [
+      "AWS",
+      "FHIR",
+      "Snowflake",
+      "Python"
+    ]
+  },
+  {
+    "account_id": "zenith-telecom",
+    "name": "Zenith Telecom",
+    "industry": "Telecom",
+    "employee_count": 2900,
+    "annual_revenue_usd": 880000000,
+    "headquarters": "Phoenix, AZ",
+    "website": "https://zenithtelecom.example.com",
+    "description": "Wholesale connectivity provider expanding edge data-center footprint.",
+    "founded_year": 2003,
+    "tech_stack": [
+      "Azure",
+      "Kafka",
+      "Java"
+    ]
+  },
+  {
+    "account_id": "harborview-energy",
+    "name": "Harborview Energy",
+    "industry": "Energy",
+    "employee_count": 450,
+    "annual_revenue_usd": 140000000,
+    "headquarters": "Portland, ME",
+    "website": "https://harborviewenergy.example.com",
+    "description": "Offshore-wind developer building its first 400MW project.",
+    "founded_year": 2016,
+    "tech_stack": [
+      "GCP",
+      "Databricks",
+      "Python"
+    ]
+  },
+  {
+    "account_id": "kestrel-education",
+    "name": "Kestrel Education",
+    "industry": "Education",
+    "employee_count": 220,
+    "annual_revenue_usd": 40000000,
+    "headquarters": "Boulder, CO",
+    "website": "https://kestreleducation.example.com",
+    "description": "K-12 assessment-analytics provider used by 500 school districts.",
+    "founded_year": 2017,
+    "tech_stack": [
+      "AWS",
+      "Postgres",
+      "Python",
+      "React"
+    ]
+  }
+]

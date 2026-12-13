@@ -1,0 +1,882 @@
+[
+  {
+    "contact_id": "acme-robotics-c1",
+    "account_id": "acme-robotics",
+    "name": "Sarah Chen",
+    "title": "VP of Engineering",
+    "seniority": "VP",
+    "department": "Engineering",
+    "email": "sarah.chen@acmerobotics.example.com",
+    "linkedin_url": "https://linkedin.com/in/sarah-chen"
+  },
+  {
+    "contact_id": "acme-robotics-c2",
+    "account_id": "acme-robotics",
+    "name": "James Patel",
+    "title": "Director of Data Platform",
+    "seniority": "Director",
+    "department": "Data",
+    "email": "james.patel@acmerobotics.example.com",
+    "linkedin_url": "https://linkedin.com/in/james-patel"
+  },
+  {
+    "contact_id": "acme-robotics-c3",
+    "account_id": "acme-robotics",
+    "name": "Priya Okafor",
+    "title": "Chief Technology Officer",
+    "seniority": "C-Level",
+    "department": "Executive",
+    "email": "priya.okafor@acmerobotics.example.com",
+    "linkedin_url": "https://linkedin.com/in/priya-okafor"
+  },
+  {
+    "contact_id": "acme-robotics-c4",
+    "account_id": "acme-robotics",
+    "name": "Marcus Rossi",
+    "title": "Engineering Manager, Platform",
+    "seniority": "Manager",
+    "department": "Engineering",
+    "email": "marcus.rossi@acmerobotics.example.com",
+    "linkedin_url": "https://linkedin.com/in/marcus-rossi"
+  },
+  {
+    "contact_id": "northwind-logistics-c1",
+    "account_id": "northwind-logistics",
+    "name": "James Okafor",
+    "title": "VP of Engineering",
+    "seniority": "VP",
+    "department": "Engineering",
+    "email": "james.okafor@northwindlogistics.example.com",
+    "linkedin_url": "https://linkedin.com/in/james-okafor"
+  },
+  {
+    "contact_id": "northwind-logistics-c2",
+    "account_id": "northwind-logistics",
+    "name": "Priya Rossi",
+    "title": "Director of Data Platform",
+    "seniority": "Director",
+    "department": "Data",
+    "email": "priya.rossi@northwindlogistics.example.com",
+    "linkedin_url": "https://linkedin.com/in/priya-rossi"
+  },
+  {
+    "contact_id": "northwind-logistics-c3",
+    "account_id": "northwind-logistics",
+    "name": "Marcus Nguyen",
+    "title": "Chief Technology Officer",
+    "seniority": "C-Level",
+    "department": "Executive",
+    "email": "marcus.nguyen@northwindlogistics.example.com",
+    "linkedin_url": "https://linkedin.com/in/marcus-nguyen"
+  },
+  {
+    "contact_id": "helios-energy-c1",
+    "account_id": "helios-energy",
+    "name": "Priya Nguyen",
+    "title": "VP of Engineering",
+    "seniority": "VP",
+    "department": "Engineering",
+    "email": "priya.nguyen@heliosenergy.example.com",
+    "linkedin_url": "https://linkedin.com/in/priya-nguyen"
+  },
+  {
+    "contact_id": "helios-energy-c2",
+    "account_id": "helios-energy",
+    "name": "Marcus Garcia",
+    "title": "Director of Data Platform",
+    "seniority": "Director",
+    "department": "Data",
+    "email": "marcus.garcia@heliosenergy.example.com",
+    "linkedin_url": "https://linkedin.com/in/marcus-garcia"
+  },
+  {
+    "contact_id": "helios-energy-c3",
+    "account_id": "helios-energy",
+    "name": "Elena Kim",
+    "title": "Chief Technology Officer",
+    "seniority": "C-Level",
+    "department": "Executive",
+    "email": "elena.kim@heliosenergy.example.com",
+    "linkedin_url": "https://linkedin.com/in/elena-kim"
+  },
+  {
+    "contact_id": "helios-energy-c4",
+    "account_id": "helios-energy",
+    "name": "David Walsh",
+    "title": "Engineering Manager, Platform",
+    "seniority": "Manager",
+    "department": "Engineering",
+    "email": "david.walsh@heliosenergy.example.com",
+    "linkedin_url": "https://linkedin.com/in/david-walsh"
+  },
+  {
+    "contact_id": "vertex-health-c1",
+    "account_id": "vertex-health",
+    "name": "Marcus Kim",
+    "title": "VP of Engineering",
+    "seniority": "VP",
+    "department": "Engineering",
+    "email": "marcus.kim@vertexhealth.example.com",
+    "linkedin_url": "https://linkedin.com/in/marcus-kim"
+  },
+  {
+    "contact_id": "vertex-health-c2",
+    "account_id": "vertex-health",
+    "name": "Elena Walsh",
+    "title": "Director of Data Platform",
+    "seniority": "Director",
+    "department": "Data",
+    "email": "elena.walsh@vertexhealth.example.com",
+    "linkedin_url": "https://linkedin.com/in/elena-walsh"
+  },
+  {
+    "contact_id": "vertex-health-c3",
+    "account_id": "vertex-health",
+    "name": "David Haddad",
+    "title": "Chief Technology Officer",
+    "seniority": "C-Level",
+    "department": "Executive",
+    "email": "david.haddad@vertexhealth.example.com",
+    "linkedin_url": "https://linkedin.com/in/david-haddad"
+  },
+  {
+    "contact_id": "quantum-pay-c1",
+    "account_id": "quantum-pay",
+    "name": "Elena Haddad",
+    "title": "VP of Engineering",
+    "seniority": "VP",
+    "department": "Engineering",
+    "email": "elena.haddad@quantumpay.example.com",
+    "linkedin_url": "https://linkedin.com/in/elena-haddad"
+  },
+  {
+    "contact_id": "quantum-pay-c2",
+    "account_id": "quantum-pay",
+    "name": "David Silva",
+    "title": "Director of Data Platform",
+    "seniority": "Director",
+    "department": "Data",
+    "email": "david.silva@quantumpay.example.com",
+    "linkedin_url": "https://linkedin.com/in/david-silva"
+  },
+  {
+    "contact_id": "quantum-pay-c3",
+    "account_id": "quantum-pay",
+    "name": "Aisha Novak",
+    "title": "Chief Technology Officer",
+    "seniority": "C-Level",
+    "department": "Executive",
+    "email": "aisha.novak@quantumpay.example.com",
+    "linkedin_url": "https://linkedin.com/in/aisha-novak"
+  },
+  {
+    "contact_id": "quantum-pay-c4",
+    "account_id": "quantum-pay",
+    "name": "Tom Ahmed",
+    "title": "Engineering Manager, Platform",
+    "seniority": "Manager",
+    "department": "Engineering",
+    "email": "tom.ahmed@quantumpay.example.com",
+    "linkedin_url": "https://linkedin.com/in/tom-ahmed"
+  },
+  {
+    "contact_id": "cobalt-cloud-c1",
+    "account_id": "cobalt-cloud",
+    "name": "David Novak",
+    "title": "VP of Engineering",
+    "seniority": "VP",
+    "department": "Engineering",
+    "email": "david.novak@cobaltcloud.example.com",
+    "linkedin_url": "https://linkedin.com/in/david-novak"
+  },
+  {
+    "contact_id": "cobalt-cloud-c2",
+    "account_id": "cobalt-cloud",
+    "name": "Aisha Ahmed",
+    "title": "Director of Data Platform",
+    "seniority": "Director",
+    "department": "Data",
+    "email": "aisha.ahmed@cobaltcloud.example.com",
+    "linkedin_url": "https://linkedin.com/in/aisha-ahmed"
+  },
+  {
+    "contact_id": "cobalt-cloud-c3",
+    "account_id": "cobalt-cloud",
+    "name": "Tom Bauer",
+    "title": "Chief Technology Officer",
+    "seniority": "C-Level",
+    "department": "Executive",
+    "email": "tom.bauer@cobaltcloud.example.com",
+    "linkedin_url": "https://linkedin.com/in/tom-bauer"
+  },
+  {
+    "contact_id": "meridian-retail-c1",
+    "account_id": "meridian-retail",
+    "name": "Aisha Bauer",
+    "title": "VP of Engineering",
+    "seniority": "VP",
+    "department": "Engineering",
+    "email": "aisha.bauer@meridianretail.example.com",
+    "linkedin_url": "https://linkedin.com/in/aisha-bauer"
+  },
+  {
+    "contact_id": "meridian-retail-c2",
+    "account_id": "meridian-retail",
+    "name": "Tom Costa",
+    "title": "Director of Data Platform",
+    "seniority": "Director",
+    "department": "Data",
+    "email": "tom.costa@meridianretail.example.com",
+    "linkedin_url": "https://linkedin.com/in/tom-costa"
+  },
+  {
+    "contact_id": "meridian-retail-c3",
+    "account_id": "meridian-retail",
+    "name": "Wei Reyes",
+    "title": "Chief Technology Officer",
+    "seniority": "C-Level",
+    "department": "Executive",
+    "email": "wei.reyes@meridianretail.example.com",
+    "linkedin_url": "https://linkedin.com/in/wei-reyes"
+  },
+  {
+    "contact_id": "meridian-retail-c4",
+    "account_id": "meridian-retail",
+    "name": "Carlos Park",
+    "title": "Engineering Manager, Platform",
+    "seniority": "Manager",
+    "department": "Engineering",
+    "email": "carlos.park@meridianretail.example.com",
+    "linkedin_url": "https://linkedin.com/in/carlos-park"
+  },
+  {
+    "contact_id": "orbital-media-c1",
+    "account_id": "orbital-media",
+    "name": "Tom Reyes",
+    "title": "VP of Engineering",
+    "seniority": "VP",
+    "department": "Engineering",
+    "email": "tom.reyes@orbitalmedia.example.com",
+    "linkedin_url": "https://linkedin.com/in/tom-reyes"
+  },
+  {
+    "contact_id": "orbital-media-c2",
+    "account_id": "orbital-media",
+    "name": "Wei Park",
+    "title": "Director of Data Platform",
+    "seniority": "Director",
+    "department": "Data",
+    "email": "wei.park@orbitalmedia.example.com",
+    "linkedin_url": "https://linkedin.com/in/wei-park"
+  },
+  {
+    "contact_id": "orbital-media-c3",
+    "account_id": "orbital-media",
+    "name": "Carlos Iyer",
+    "title": "Chief Technology Officer",
+    "seniority": "C-Level",
+    "department": "Executive",
+    "email": "carlos.iyer@orbitalmedia.example.com",
+    "linkedin_url": "https://linkedin.com/in/carlos-iyer"
+  },
+  {
+    "contact_id": "pioneer-edu-c1",
+    "account_id": "pioneer-edu",
+    "name": "Wei Iyer",
+    "title": "VP of Engineering",
+    "seniority": "VP",
+    "department": "Engineering",
+    "email": "wei.iyer@pioneeredu.example.com",
+    "linkedin_url": "https://linkedin.com/in/wei-iyer"
+  },
+  {
+    "contact_id": "pioneer-edu-c2",
+    "account_id": "pioneer-edu",
+    "name": "Carlos Moss",
+    "title": "Director of Data Platform",
+    "seniority": "Director",
+    "department": "Data",
+    "email": "carlos.moss@pioneeredu.example.com",
+    "linkedin_url": "https://linkedin.com/in/carlos-moss"
+  },
+  {
+    "contact_id": "pioneer-edu-c3",
+    "account_id": "pioneer-edu",
+    "name": "Nina Vargas",
+    "title": "Chief Technology Officer",
+    "seniority": "C-Level",
+    "department": "Executive",
+    "email": "nina.vargas@pioneeredu.example.com",
+    "linkedin_url": "https://linkedin.com/in/nina-vargas"
+  },
+  {
+    "contact_id": "pioneer-edu-c4",
+    "account_id": "pioneer-edu",
+    "name": "Omar Khan",
+    "title": "Engineering Manager, Platform",
+    "seniority": "Manager",
+    "department": "Engineering",
+    "email": "omar.khan@pioneeredu.example.com",
+    "linkedin_url": "https://linkedin.com/in/omar-khan"
+  },
+  {
+    "contact_id": "summit-telecom-c1",
+    "account_id": "summit-telecom",
+    "name": "Carlos Vargas",
+    "title": "VP of Engineering",
+    "seniority": "VP",
+    "department": "Engineering",
+    "email": "carlos.vargas@summittelecom.example.com",
+    "linkedin_url": "https://linkedin.com/in/carlos-vargas"
+  },
+  {
+    "contact_id": "summit-telecom-c2",
+    "account_id": "summit-telecom",
+    "name": "Nina Khan",
+    "title": "Director of Data Platform",
+    "seniority": "Director",
+    "department": "Data",
+    "email": "nina.khan@summittelecom.example.com",
+    "linkedin_url": "https://linkedin.com/in/nina-khan"
+  },
+  {
+    "contact_id": "summit-telecom-c3",
+    "account_id": "summit-telecom",
+    "name": "Omar Cruz",
+    "title": "Chief Technology Officer",
+    "seniority": "C-Level",
+    "department": "Executive",
+    "email": "omar.cruz@summittelecom.example.com",
+    "linkedin_url": "https://linkedin.com/in/omar-cruz"
+  },
+  {
+    "contact_id": "brightwave-software-c1",
+    "account_id": "brightwave-software",
+    "name": "Nina Cruz",
+    "title": "VP of Engineering",
+    "seniority": "VP",
+    "department": "Engineering",
+    "email": "nina.cruz@brightwavesoftware.example.com",
+    "linkedin_url": "https://linkedin.com/in/nina-cruz"
+  },
+  {
+    "contact_id": "brightwave-software-c2",
+    "account_id": "brightwave-software",
+    "name": "Omar Bianchi",
+    "title": "Director of Data Platform",
+    "seniority": "Director",
+    "department": "Data",
+    "email": "omar.bianchi@brightwavesoftware.example.com",
+    "linkedin_url": "https://linkedin.com/in/omar-bianchi"
+  },
+  {
+    "contact_id": "brightwave-software-c3",
+    "account_id": "brightwave-software",
+    "name": "Grace Owens",
+    "title": "Chief Technology Officer",
+    "seniority": "C-Level",
+    "department": "Executive",
+    "email": "grace.owens@brightwavesoftware.example.com",
+    "linkedin_url": "https://linkedin.com/in/grace-owens"
+  },
+  {
+    "contact_id": "brightwave-software-c4",
+    "account_id": "brightwave-software",
+    "name": "Liam Mehta",
+    "title": "Engineering Manager, Platform",
+    "seniority": "Manager",
+    "department": "Engineering",
+    "email": "liam.mehta@brightwavesoftware.example.com",
+    "linkedin_url": "https://linkedin.com/in/liam-mehta"
+  },
+  {
+    "contact_id": "ironclad-manufacturing-c1",
+    "account_id": "ironclad-manufacturing",
+    "name": "Omar Owens",
+    "title": "VP of Engineering",
+    "seniority": "VP",
+    "department": "Engineering",
+    "email": "omar.owens@ironcladmanufacturing.example.com",
+    "linkedin_url": "https://linkedin.com/in/omar-owens"
+  },
+  {
+    "contact_id": "ironclad-manufacturing-c2",
+    "account_id": "ironclad-manufacturing",
+    "name": "Grace Mehta",
+    "title": "Director of Data Platform",
+    "seniority": "Director",
+    "department": "Data",
+    "email": "grace.mehta@ironcladmanufacturing.example.com",
+    "linkedin_url": "https://linkedin.com/in/grace-mehta"
+  },
+  {
+    "contact_id": "ironclad-manufacturing-c3",
+    "account_id": "ironclad-manufacturing",
+    "name": "Liam Lowe",
+    "title": "Chief Technology Officer",
+    "seniority": "C-Level",
+    "department": "Executive",
+    "email": "liam.lowe@ironcladmanufacturing.example.com",
+    "linkedin_url": "https://linkedin.com/in/liam-lowe"
+  },
+  {
+    "contact_id": "cascade-fintech-c1",
+    "account_id": "cascade-fintech",
+    "name": "Grace Lowe",
+    "title": "VP of Engineering",
+    "seniority": "VP",
+    "department": "Engineering",
+    "email": "grace.lowe@cascadefintech.example.com",
+    "linkedin_url": "https://linkedin.com/in/grace-lowe"
+  },
+  {
+    "contact_id": "cascade-fintech-c2",
+    "account_id": "cascade-fintech",
+    "name": "Liam Chen",
+    "title": "Director of Data Platform",
+    "seniority": "Director",
+    "department": "Data",
+    "email": "liam.chen@cascadefintech.example.com",
+    "linkedin_url": "https://linkedin.com/in/liam-chen"
+  },
+  {
+    "contact_id": "cascade-fintech-c3",
+    "account_id": "cascade-fintech",
+    "name": "Sofia Patel",
+    "title": "Chief Technology Officer",
+    "seniority": "C-Level",
+    "department": "Executive",
+    "email": "sofia.patel@cascadefintech.example.com",
+    "linkedin_url": "https://linkedin.com/in/sofia-patel"
+  },
+  {
+    "contact_id": "cascade-fintech-c4",
+    "account_id": "cascade-fintech",
+    "name": "Noah Okafor",
+    "title": "Engineering Manager, Platform",
+    "seniority": "Manager",
+    "department": "Engineering",
+    "email": "noah.okafor@cascadefintech.example.com",
+    "linkedin_url": "https://linkedin.com/in/noah-okafor"
+  },
+  {
+    "contact_id": "evergreen-health-c1",
+    "account_id": "evergreen-health",
+    "name": "Liam Patel",
+    "title": "VP of Engineering",
+    "seniority": "VP",
+    "department": "Engineering",
+    "email": "liam.patel@evergreenhealth.example.com",
+    "linkedin_url": "https://linkedin.com/in/liam-patel"
+  },
+  {
+    "contact_id": "evergreen-health-c2",
+    "account_id": "evergreen-health",
+    "name": "Sofia Okafor",
+    "title": "Director of Data Platform",
+    "seniority": "Director",
+    "department": "Data",
+    "email": "sofia.okafor@evergreenhealth.example.com",
+    "linkedin_url": "https://linkedin.com/in/sofia-okafor"
+  },
+  {
+    "contact_id": "evergreen-health-c3",
+    "account_id": "evergreen-health",
+    "name": "Noah Rossi",
+    "title": "Chief Technology Officer",
+    "seniority": "C-Level",
+    "department": "Executive",
+    "email": "noah.rossi@evergreenhealth.example.com",
+    "linkedin_url": "https://linkedin.com/in/noah-rossi"
+  },
+  {
+    "contact_id": "nimbus-retail-c1",
+    "account_id": "nimbus-retail",
+    "name": "Sofia Rossi",
+    "title": "VP of Engineering",
+    "seniority": "VP",
+    "department": "Engineering",
+    "email": "sofia.rossi@nimbusretail.example.com",
+    "linkedin_url": "https://linkedin.com/in/sofia-rossi"
+  },
+  {
+    "contact_id": "nimbus-retail-c2",
+    "account_id": "nimbus-retail",
+    "name": "Noah Nguyen",
+    "title": "Director of Data Platform",
+    "seniority": "Director",
+    "department": "Data",
+    "email": "noah.nguyen@nimbusretail.example.com",
+    "linkedin_url": "https://linkedin.com/in/noah-nguyen"
+  },
+  {
+    "contact_id": "nimbus-retail-c3",
+    "account_id": "nimbus-retail",
+    "name": "Maya Garcia",
+    "title": "Chief Technology Officer",
+    "seniority": "C-Level",
+    "department": "Executive",
+    "email": "maya.garcia@nimbusretail.example.com",
+    "linkedin_url": "https://linkedin.com/in/maya-garcia"
+  },
+  {
+    "contact_id": "nimbus-retail-c4",
+    "account_id": "nimbus-retail",
+    "name": "Ethan Kim",
+    "title": "Engineering Manager, Platform",
+    "seniority": "Manager",
+    "department": "Engineering",
+    "email": "ethan.kim@nimbusretail.example.com",
+    "linkedin_url": "https://linkedin.com/in/ethan-kim"
+  },
+  {
+    "contact_id": "apex-energy-c1",
+    "account_id": "apex-energy",
+    "name": "Noah Garcia",
+    "title": "VP of Engineering",
+    "seniority": "VP",
+    "department": "Engineering",
+    "email": "noah.garcia@apexenergy.example.com",
+    "linkedin_url": "https://linkedin.com/in/noah-garcia"
+  },
+  {
+    "contact_id": "apex-energy-c2",
+    "account_id": "apex-energy",
+    "name": "Maya Kim",
+    "title": "Director of Data Platform",
+    "seniority": "Director",
+    "department": "Data",
+    "email": "maya.kim@apexenergy.example.com",
+    "linkedin_url": "https://linkedin.com/in/maya-kim"
+  },
+  {
+    "contact_id": "apex-energy-c3",
+    "account_id": "apex-energy",
+    "name": "Ethan Walsh",
+    "title": "Chief Technology Officer",
+    "seniority": "C-Level",
+    "department": "Executive",
+    "email": "ethan.walsh@apexenergy.example.com",
+    "linkedin_url": "https://linkedin.com/in/ethan-walsh"
+  },
+  {
+    "contact_id": "lumen-media-c1",
+    "account_id": "lumen-media",
+    "name": "Maya Walsh",
+    "title": "VP of Engineering",
+    "seniority": "VP",
+    "department": "Engineering",
+    "email": "maya.walsh@lumenmedia.example.com",
+    "linkedin_url": "https://linkedin.com/in/maya-walsh"
+  },
+  {
+    "contact_id": "lumen-media-c2",
+    "account_id": "lumen-media",
+    "name": "Ethan Haddad",
+    "title": "Director of Data Platform",
+    "seniority": "Director",
+    "department": "Data",
+    "email": "ethan.haddad@lumenmedia.example.com",
+    "linkedin_url": "https://linkedin.com/in/ethan-haddad"
+  },
+  {
+    "contact_id": "lumen-media-c3",
+    "account_id": "lumen-media",
+    "name": "Lucia Silva",
+    "title": "Chief Technology Officer",
+    "seniority": "C-Level",
+    "department": "Executive",
+    "email": "lucia.silva@lumenmedia.example.com",
+    "linkedin_url": "https://linkedin.com/in/lucia-silva"
+  },
+  {
+    "contact_id": "lumen-media-c4",
+    "account_id": "lumen-media",
+    "name": "Ravi Novak",
+    "title": "Engineering Manager, Platform",
+    "seniority": "Manager",
+    "department": "Engineering",
+    "email": "ravi.novak@lumenmedia.example.com",
+    "linkedin_url": "https://linkedin.com/in/ravi-novak"
+  },
+  {
+    "contact_id": "forge-logistics-c1",
+    "account_id": "forge-logistics",
+    "name": "Ethan Silva",
+    "title": "VP of Engineering",
+    "seniority": "VP",
+    "department": "Engineering",
+    "email": "ethan.silva@forgelogistics.example.com",
+    "linkedin_url": "https://linkedin.com/in/ethan-silva"
+  },
+  {
+    "contact_id": "forge-logistics-c2",
+    "account_id": "forge-logistics",
+    "name": "Lucia Novak",
+    "title": "Director of Data Platform",
+    "seniority": "Director",
+    "department": "Data",
+    "email": "lucia.novak@forgelogistics.example.com",
+    "linkedin_url": "https://linkedin.com/in/lucia-novak"
+  },
+  {
+    "contact_id": "forge-logistics-c3",
+    "account_id": "forge-logistics",
+    "name": "Ravi Ahmed",
+    "title": "Chief Technology Officer",
+    "seniority": "C-Level",
+    "department": "Executive",
+    "email": "ravi.ahmed@forgelogistics.example.com",
+    "linkedin_url": "https://linkedin.com/in/ravi-ahmed"
+  },
+  {
+    "contact_id": "delta-software-c1",
+    "account_id": "delta-software",
+    "name": "Lucia Ahmed",
+    "title": "VP of Engineering",
+    "seniority": "VP",
+    "department": "Engineering",
+    "email": "lucia.ahmed@deltasoftware.example.com",
+    "linkedin_url": "https://linkedin.com/in/lucia-ahmed"
+  },
+  {
+    "contact_id": "delta-software-c2",
+    "account_id": "delta-software",
+    "name": "Ravi Bauer",
+    "title": "Director of Data Platform",
+    "seniority": "Director",
+    "department": "Data",
+    "email": "ravi.bauer@deltasoftware.example.com",
+    "linkedin_url": "https://linkedin.com/in/ravi-bauer"
+  },
+  {
+    "contact_id": "delta-software-c3",
+    "account_id": "delta-software",
+    "name": "Hana Costa",
+    "title": "Chief Technology Officer",
+    "seniority": "C-Level",
+    "department": "Executive",
+    "email": "hana.costa@deltasoftware.example.com",
+    "linkedin_url": "https://linkedin.com/in/hana-costa"
+  },
+  {
+    "contact_id": "delta-software-c4",
+    "account_id": "delta-software",
+    "name": "Diego Reyes",
+    "title": "Engineering Manager, Platform",
+    "seniority": "Manager",
+    "department": "Engineering",
+    "email": "diego.reyes@deltasoftware.example.com",
+    "linkedin_url": "https://linkedin.com/in/diego-reyes"
+  },
+  {
+    "contact_id": "polaris-fintech-c1",
+    "account_id": "polaris-fintech",
+    "name": "Ravi Costa",
+    "title": "VP of Engineering",
+    "seniority": "VP",
+    "department": "Engineering",
+    "email": "ravi.costa@polarisfintech.example.com",
+    "linkedin_url": "https://linkedin.com/in/ravi-costa"
+  },
+  {
+    "contact_id": "polaris-fintech-c2",
+    "account_id": "polaris-fintech",
+    "name": "Hana Reyes",
+    "title": "Director of Data Platform",
+    "seniority": "Director",
+    "department": "Data",
+    "email": "hana.reyes@polarisfintech.example.com",
+    "linkedin_url": "https://linkedin.com/in/hana-reyes"
+  },
+  {
+    "contact_id": "polaris-fintech-c3",
+    "account_id": "polaris-fintech",
+    "name": "Diego Park",
+    "title": "Chief Technology Officer",
+    "seniority": "C-Level",
+    "department": "Executive",
+    "email": "diego.park@polarisfintech.example.com",
+    "linkedin_url": "https://linkedin.com/in/diego-park"
+  },
+  {
+    "contact_id": "granite-manufacturing-c1",
+    "account_id": "granite-manufacturing",
+    "name": "Hana Park",
+    "title": "VP of Engineering",
+    "seniority": "VP",
+    "department": "Engineering",
+    "email": "hana.park@granitemanufacturing.example.com",
+    "linkedin_url": "https://linkedin.com/in/hana-park"
+  },
+  {
+    "contact_id": "granite-manufacturing-c2",
+    "account_id": "granite-manufacturing",
+    "name": "Diego Iyer",
+    "title": "Director of Data Platform",
+    "seniority": "Director",
+    "department": "Data",
+    "email": "diego.iyer@granitemanufacturing.example.com",
+    "linkedin_url": "https://linkedin.com/in/diego-iyer"
+  },
+  {
+    "contact_id": "granite-manufacturing-c3",
+    "account_id": "granite-manufacturing",
+    "name": "Zoe Moss",
+    "title": "Chief Technology Officer",
+    "seniority": "C-Level",
+    "department": "Executive",
+    "email": "zoe.moss@granitemanufacturing.example.com",
+    "linkedin_url": "https://linkedin.com/in/zoe-moss"
+  },
+  {
+    "contact_id": "granite-manufacturing-c4",
+    "account_id": "granite-manufacturing",
+    "name": "Ian Vargas",
+    "title": "Engineering Manager, Platform",
+    "seniority": "Manager",
+    "department": "Engineering",
+    "email": "ian.vargas@granitemanufacturing.example.com",
+    "linkedin_url": "https://linkedin.com/in/ian-vargas"
+  },
+  {
+    "contact_id": "sable-healthcare-c1",
+    "account_id": "sable-healthcare",
+    "name": "Diego Moss",
+    "title": "VP of Engineering",
+    "seniority": "VP",
+    "department": "Engineering",
+    "email": "diego.moss@sablehealthcare.example.com",
+    "linkedin_url": "https://linkedin.com/in/diego-moss"
+  },
+  {
+    "contact_id": "sable-healthcare-c2",
+    "account_id": "sable-healthcare",
+    "name": "Zoe Vargas",
+    "title": "Director of Data Platform",
+    "seniority": "Director",
+    "department": "Data",
+    "email": "zoe.vargas@sablehealthcare.example.com",
+    "linkedin_url": "https://linkedin.com/in/zoe-vargas"
+  },
+  {
+    "contact_id": "sable-healthcare-c3",
+    "account_id": "sable-healthcare",
+    "name": "Ian Khan",
+    "title": "Chief Technology Officer",
+    "seniority": "C-Level",
+    "department": "Executive",
+    "email": "ian.khan@sablehealthcare.example.com",
+    "linkedin_url": "https://linkedin.com/in/ian-khan"
+  },
+  {
+    "contact_id": "zenith-telecom-c1",
+    "account_id": "zenith-telecom",
+    "name": "Zoe Khan",
+    "title": "VP of Engineering",
+    "seniority": "VP",
+    "department": "Engineering",
+    "email": "zoe.khan@zenithtelecom.example.com",
+    "linkedin_url": "https://linkedin.com/in/zoe-khan"
+  },
+  {
+    "contact_id": "zenith-telecom-c2",
+    "account_id": "zenith-telecom",
+    "name": "Ian Cruz",
+    "title": "Director of Data Platform",
+    "seniority": "Director",
+    "department": "Data",
+    "email": "ian.cruz@zenithtelecom.example.com",
+    "linkedin_url": "https://linkedin.com/in/ian-cruz"
+  },
+  {
+    "contact_id": "zenith-telecom-c3",
+    "account_id": "zenith-telecom",
+    "name": "Amara Bianchi",
+    "title": "Chief Technology Officer",
+    "seniority": "C-Level",
+    "department": "Executive",
+    "email": "amara.bianchi@zenithtelecom.example.com",
+    "linkedin_url": "https://linkedin.com/in/amara-bianchi"
+  },
+  {
+    "contact_id": "zenith-telecom-c4",
+    "account_id": "zenith-telecom",
+    "name": "Sarah Owens",
+    "title": "Engineering Manager, Platform",
+    "seniority": "Manager",
+    "department": "Engineering",
+    "email": "sarah.owens@zenithtelecom.example.com",
+    "linkedin_url": "https://linkedin.com/in/sarah-owens"
+  },
+  {
+    "contact_id": "harborview-energy-c1",
+    "account_id": "harborview-energy",
+    "name": "Ian Bianchi",
+    "title": "VP of Engineering",
+    "seniority": "VP",
+    "department": "Engineering",
+    "email": "ian.bianchi@harborviewenergy.example.com",
+    "linkedin_url": "https://linkedin.com/in/ian-bianchi"
+  },
+  {
+    "contact_id": "harborview-energy-c2",
+    "account_id": "harborview-energy",
+    "name": "Amara Owens",
+    "title": "Director of Data Platform",
+    "seniority": "Director",
+    "department": "Data",
+    "email": "amara.owens@harborviewenergy.example.com",
+    "linkedin_url": "https://linkedin.com/in/amara-owens"
+  },
+  {
+    "contact_id": "harborview-energy-c3",
+    "account_id": "harborview-energy",
+    "name": "Sarah Mehta",
+    "title": "Chief Technology Officer",
+    "seniority": "C-Level",
+    "department": "Executive",
+    "email": "sarah.mehta@harborviewenergy.example.com",
+    "linkedin_url": "https://linkedin.com/in/sarah-mehta"
+  },
+  {
+    "contact_id": "kestrel-education-c1",
+    "account_id": "kestrel-education",
+    "name": "Amara Mehta",
+    "title": "VP of Engineering",
+    "seniority": "VP",
+    "department": "Engineering",
+    "email": "amara.mehta@kestreleducation.example.com",
+    "linkedin_url": "https://linkedin.com/in/amara-mehta"
+  },
+  {
+    "contact_id": "kestrel-education-c2",
+    "account_id": "kestrel-education",
+    "name": "Sarah Lowe",
+    "title": "Director of Data Platform",
+    "seniority": "Director",
+    "department": "Data",
+    "email": "sarah.lowe@kestreleducation.example.com",
+    "linkedin_url": "https://linkedin.com/in/sarah-lowe"
+  },
+  {
+    "contact_id": "kestrel-education-c3",
+    "account_id": "kestrel-education",
+    "name": "James Chen",
+    "title": "Chief Technology Officer",
+    "seniority": "C-Level",
+    "department": "Executive",
+    "email": "james.chen@kestreleducation.example.com",
+    "linkedin_url": "https://linkedin.com/in/james-chen"
+  },
+  {
+    "contact_id": "kestrel-education-c4",
+    "account_id": "kestrel-education",
+    "name": "Priya Patel",
+    "title": "Engineering Manager, Platform",
+    "seniority": "Manager",
+    "department": "Engineering",
+    "email": "priya.patel@kestreleducation.example.com",
+    "linkedin_url": "https://linkedin.com/in/priya-patel"
+  }
+]

@@ -1,0 +1,164 @@
+[
+  {
+    "opportunity_id": "opp-acme-robotics-1",
+    "account_id": "acme-robotics",
+    "name": "Acme Robotics \u2014 Platform expansion",
+    "stage": "prospecting",
+    "amount_usd": 50000,
+    "close_date": "2026-08-15",
+    "owner": "Jordan Blake"
+  },
+  {
+    "opportunity_id": "opp-acme-robotics-2",
+    "account_id": "acme-robotics",
+    "name": "Acme Robotics \u2014 Pilot (closed)",
+    "stage": "closed_won",
+    "amount_usd": 40000,
+    "close_date": "2026-02-10",
+    "owner": "Jordan Blake"
+  },
+  {
+    "opportunity_id": "opp-helios-energy-1",
+    "account_id": "helios-energy",
+    "name": "Helios Energy \u2014 Platform expansion",
+    "stage": "proposal",
+    "amount_usd": 100000,
+    "close_date": "2026-10-15",
+    "owner": "Jordan Blake"
+  },
+  {
+    "opportunity_id": "opp-quantum-pay-1",
+    "account_id": "quantum-pay",
+    "name": "QuantumPay \u2014 Platform expansion",
+    "stage": "prospecting",
+    "amount_usd": 150000,
+    "close_date": "2026-08-15",
+    "owner": "Jordan Blake"
+  },
+  {
+    "opportunity_id": "opp-cobalt-cloud-2",
+    "account_id": "cobalt-cloud",
+    "name": "Cobalt Cloud \u2014 Pilot (closed)",
+    "stage": "closed_lost",
+    "amount_usd": 40000,
+    "close_date": "2026-02-10",
+    "owner": "Jordan Blake"
+  },
+  {
+    "opportunity_id": "opp-meridian-retail-1",
+    "account_id": "meridian-retail",
+    "name": "Meridian Retail Group \u2014 Platform expansion",
+    "stage": "proposal",
+    "amount_usd": 200000,
+    "close_date": "2026-10-15",
+    "owner": "Jordan Blake"
+  },
+  {
+    "opportunity_id": "opp-pioneer-edu-1",
+    "account_id": "pioneer-edu",
+    "name": "Pioneer Education \u2014 Platform expansion",
+    "stage": "prospecting",
+    "amount_usd": 75000,
+    "close_date": "2026-08-15",
+    "owner": "Jordan Blake"
+  },
+  {
+    "opportunity_id": "opp-brightwave-software-1",
+    "account_id": "brightwave-software",
+    "name": "Brightwave Software \u2014 Platform expansion",
+    "stage": "proposal",
+    "amount_usd": 125000,
+    "close_date": "2026-10-15",
+    "owner": "Jordan Blake"
+  },
+  {
+    "opportunity_id": "opp-brightwave-software-2",
+    "account_id": "brightwave-software",
+    "name": "Brightwave Software \u2014 Pilot (closed)",
+    "stage": "closed_won",
+    "amount_usd": 40000,
+    "close_date": "2026-02-10",
+    "owner": "Jordan Blake"
+  },
+  {
+    "opportunity_id": "opp-cascade-fintech-1",
+    "account_id": "cascade-fintech",
+    "name": "Cascade Fintech \u2014 Platform expansion",
+    "stage": "prospecting",
+    "amount_usd": 175000,
+    "close_date": "2026-08-15",
+    "owner": "Jordan Blake"
+  },
+  {
+    "opportunity_id": "opp-nimbus-retail-1",
+    "account_id": "nimbus-retail",
+    "name": "Nimbus Retail \u2014 Platform expansion",
+    "stage": "proposal",
+    "amount_usd": 50000,
+    "close_date": "2026-10-15",
+    "owner": "Jordan Blake"
+  },
+  {
+    "opportunity_id": "opp-apex-energy-2",
+    "account_id": "apex-energy",
+    "name": "Apex Energy Partners \u2014 Pilot (closed)",
+    "stage": "closed_lost",
+    "amount_usd": 40000,
+    "close_date": "2026-02-10",
+    "owner": "Jordan Blake"
+  },
+  {
+    "opportunity_id": "opp-lumen-media-1",
+    "account_id": "lumen-media",
+    "name": "Lumen Media \u2014 Platform expansion",
+    "stage": "prospecting",
+    "amount_usd": 100000,
+    "close_date": "2026-08-15",
+    "owner": "Jordan Blake"
+  },
+  {
+    "opportunity_id": "opp-delta-software-1",
+    "account_id": "delta-software",
+    "name": "Delta Software \u2014 Platform expansion",
+    "stage": "proposal",
+    "amount_usd": 150000,
+    "close_date": "2026-10-15",
+    "owner": "Jordan Blake"
+  },
+  {
+    "opportunity_id": "opp-granite-manufacturing-1",
+    "account_id": "granite-manufacturing",
+    "name": "Granite Manufacturing \u2014 Platform expansion",
+    "stage": "prospecting",
+    "amount_usd": 200000,
+    "close_date": "2026-08-15",
+    "owner": "Jordan Blake"
+  },
+  {
+    "opportunity_id": "opp-granite-manufacturing-2",
+    "account_id": "granite-manufacturing",
+    "name": "Granite Manufacturing \u2014 Pilot (closed)",
+    "stage": "closed_won",
+    "amount_usd": 40000,
+    "close_date": "2026-02-10",
+    "owner": "Jordan Blake"
+  },
+  {
+    "opportunity_id": "opp-zenith-telecom-1",
+    "account_id": "zenith-telecom",
+    "name": "Zenith Telecom \u2014 Platform expansion",
+    "stage": "proposal",
+    "amount_usd": 75000,
+    "close_date": "2026-10-15",
+    "owner": "Jordan Blake"
+  },
+  {
+    "opportunity_id": "opp-kestrel-education-1",
+    "account_id": "kestrel-education",
+    "name": "Kestrel Education \u2014 Platform expansion",
+    "stage": "prospecting",
+    "amount_usd": 125000,
+    "close_date": "2026-08-15",
+    "owner": "Jordan Blake"
+  }
+]

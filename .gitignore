@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual envs
+.venv/
+venv/
+
+# uv
+.uv/
+
+# Environment / secrets
+.env
+*.local
+
+# Test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# CRM database (generated, file-backed demo DB)
+*.db
+*.sqlite
+*.sqlite3
+data/crm.db
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
